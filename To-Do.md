@@ -1,0 +1,6 @@
+- [ ] Calculate normals in the shader.
+- [ ] Set up imgui.
+- [ ] Find a way to support 32-bit and 64-bit.
+- [ ] Mesh should need to use shader_program_.
+    - [ ] The binding can happen outside.
+- [ ] When setting up collision, get the camera height to change according the height of the surface like [here](http://blog.cheesekeg.com/not-so-infinite-simplex-noise-map-in-3d/).
