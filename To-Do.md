@@ -4,3 +4,8 @@
 - [ ] Mesh should need to use shader_program_.
     - [ ] The binding can happen outside.
 - [ ] When setting up collision, get the camera height to change according the height of the surface like [here](http://blog.cheesekeg.com/not-so-infinite-simplex-noise-map-in-3d/).
+
+## Resources
+
++ http://oskarstalberg.tumblr.com/post/136461533291/polygonal-planet-project-a-study-in-tilesets-by
++ https://eev.ee/blog/2016/05/29/perlin-noise/
