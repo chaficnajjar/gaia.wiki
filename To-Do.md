@@ -9,3 +9,4 @@
 
 + http://oskarstalberg.tumblr.com/post/136461533291/polygonal-planet-project-a-study-in-tilesets-by
 + https://eev.ee/blog/2016/05/29/perlin-noise/
++ http://cmaher.github.io/posts/working-with-simplex-noise/
